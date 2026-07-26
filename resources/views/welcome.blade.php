@@ -51,6 +51,16 @@
                 <img src="{{ asset('images/bina-inc0me-ke2.jpg') }}" alt="Bina Income Ke-2" style="width: 100%; height: auto; display: block;">
             </div>
 
+            <!-- Gambar 4 -->
+            <div style="border-radius: 16px; overflow: hidden; box-shadow: 0 10px 25px rgba(0,0,0,0.15);">
+                <img src="{{ asset('images/eastel-jana-pendapatan.jpg') }}" alt="Bina Income Ke-2" style="width: 100%; height: auto; display: block;">
+            </div>
+
+            <!-- Gambar 5 -->
+            <div style="border-radius: 16px; overflow: hidden; box-shadow: 0 10px 25px rgba(0,0,0,0.15);">
+                <img src="{{ asset('images/semua-Plan-eastel.jpg') }}" alt="Bina Income Ke-2" style="width: 100%; height: auto; display: block;">
+            </div>
+
         </div>
     </section>
 
