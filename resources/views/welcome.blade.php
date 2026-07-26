@@ -195,5 +195,92 @@
             }
         }
     </style>
+    <!-- ========================================== -->
+    <!-- ELEMENT MUZIK LATAR BELAKANG              -->
+    <!-- ========================================== -->
+    <audio id="bgMusic" loop>
+        <source src="{{ asset('audio/bg-music.mp3') }}" type="audio/mpeg">
+        Pelayar anda tidak menyokong audio.
+    </audio>
+
+    <!-- Butang Kawalan Muzik (Terapung di Kiri Bawah) -->
+    <button id="musicToggleBtn" onclick="toggleMusic()" class="floating-music-btn">
+        <span id="musicIcon">🎵</span>
+        <span id="musicText">Muzik: OFF</span>
+    </button>
+
+    <!-- Gaya CSS Butang Muzik -->
+    <style>
+        .floating-music-btn {
+            position: fixed;
+            bottom: 25px;
+            left: 25px;
+            z-index: 99999;
+            background: rgba(15, 23, 42, 0.85);
+            color: #ffffff;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            padding: 10px 18px;
+            border-radius: 30px;
+            font-size: 13px;
+            font-weight: 600;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.25);
+            backdrop-filter: blur(8px);
+            transition: all 0.3s ease;
+        }
+
+        .floating-music-btn:hover {
+            background: rgba(15, 23, 42, 1);
+            transform: scale(1.05);
+        }
+
+        /* Penyesuaian untuk Telefon Bimbit */
+        @media (max-width: 640px) {
+            .floating-music-btn {
+                bottom: 80px; /* Diletakkan di atas sedikit supaya tidak bertindih dengan butang WhatsApp */
+                left: 15px;
+                padding: 8px 14px;
+                font-size: 12px;
+            }
+        }
+    </style>
+
+    <!-- Skrip Kawalan Muzik Autoplay -->
+    <script>
+        const bgMusic = document.getElementById('bgMusic');
+        const musicBtn = document.getElementById('musicToggleBtn');
+        const musicIcon = document.getElementById('musicIcon');
+        const musicText = document.getElementById('musicText');
+
+        // Fungsi manual On / Off
+        function toggleMusic() {
+            if (bgMusic.paused) {
+                bgMusic.play();
+                musicIcon.innerText = "🔊";
+                musicText.innerText = "Muzik: ON";
+            } else {
+                bgMusic.pause();
+                musicIcon.innerText = "🔇";
+                musicText.innerText = "Muzik: OFF";
+            }
+        }
+
+        // Trik memainkan muzik secara automatik pada klik pertama pengunjung di laman web
+        document.addEventListener('click', function playOnFirstClick() {
+            if (bgMusic.paused) {
+                bgMusic.play().then(() => {
+                    musicIcon.innerText = "🔊";
+                    musicText.innerText = "Muzik: ON";
+                }).catch(error => {
+                    console.log("Autoplay dihalang oleh browser");
+                });
+            }
+            // Buang listener selepas klik pertama
+            document.removeEventListener('click', playOnFirstClick);
+        });
+    </script>
 </body>
 </html>
