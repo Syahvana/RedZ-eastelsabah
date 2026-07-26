@@ -126,10 +126,50 @@
             </div>
         </div>
     </section>
-
+<!-- Contoh paparan gambar -->
+<div style="text-align: center; margin: 20px 0;">
+    <img src="{{ asset('images/umobile-berdiri.jpg') }}" alt="Promosi Umobile" style="max-width: 100%; height: auto; border-radius: 8px;">
+    
+    <img src="{{ asset('images/wei-murah-plan.jpg') }}" alt="Plan Murah" style="max-width: 100%; height: auto; border-radius: 8px; margin-top: 15px;">
+</div>
     <!-- FOOTER -->
     <footer class="bg-gray-900 text-gray-400 py-8 text-center text-sm">
         <p>&copy; {{ date('Y') }} RedZ EASTEL SABAH. Hak Cipta Terpelihara.</p>
+        <!-- SEKSEN POSTER PROMOSI EASTEL -->
+<section style="max-width: 1000px; margin: 40px auto; padding: 0 16px; text-align: center;">
+    <h2 style="font-size: 24px; font-weight: bold; margin-bottom: 24px; color: #4c1d95;">
+        Info & Promosi Terkini Eastel
+    </h2>
+
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px;">
+        
+        <!-- Gambar 1 -->
+        <div style="background: #fff; padding: 10px; border-radius: 12px; box-shadow: 0 4px 6px rgba(0,0,0,0.1);">
+            <img src="{{ asset('images/bina-ecosystem.jpg') }}" alt="Bina Ecosystem" style="width: 100%; height: auto; border-radius: 8px;">
+        </div>
+
+        <!-- Gambar 2 (Guna '0' angka pada inc0me) -->
+        <div style="background: #fff; padding: 10px; border-radius: 12px; box-shadow: 0 4px 6px rgba(0,0,0,0.1);">
+            <img src="{{ asset('images/bina-inc0me-ke2.jpg') }}" alt="Bina Income" style="width: 100%; height: auto; border-radius: 8px;">
+        </div>
+
+        <!-- Gambar 3 -->
+        <div style="background: #fff; padding: 10px; border-radius: 12px; box-shadow: 0 4px 6px rgba(0,0,0,0.1);">
+            <img src="{{ asset('images/bina-kerjaya-ke2.jpg') }}" alt="Bina Kerjaya" style="width: 100%; height: auto; border-radius: 8px;">
+        </div>
+
+        <!-- Gambar 4 -->
+        <div style="background: #fff; padding: 10px; border-radius: 12px; box-shadow: 0 4px 6px rgba(0,0,0,0.1);">
+            <img src="{{ asset('images/bonus-pencen.jpg') }}" alt="Bonus Pencen" style="width: 100%; height: auto; border-radius: 8px;">
+        </div>
+
+        <!-- Gambar 5 -->
+        <div style="background: #fff; padding: 10px; border-radius: 12px; box-shadow: 0 4px 6px rgba(0,0,0,0.1);">
+            <img src="{{ asset('images/kena-cari-orang.jpg') }}" alt="Kena Cari Orang" style="width: 100%; height: auto; border-radius: 8px;">
+        </div>
+
+    </div>
+</section>
     </footer>
 
 </body>
