@@ -1,0 +1,12 @@
+FROM php:8.2-apache
+
+# Menyalin semua fail projek ke dalam pelayan
+COPY . /var/www/html
+
+# Menetapkan folder public/ sebagai laman utama Laravel
+RUN sed -i 's!/var/www/html!/var/www/html/public!g' /etc/apache2/sites-available/000-default.conf
+
+# Membolehkan URL rewrite Apache
+RUN a2enmod rewrite
+
+EXPOSE 80
