@@ -56,11 +56,42 @@
 
 
     <!-- ========================================== -->
-    <!-- BAHAGIAN 2: PAKEJ PLAN (DI TENGAH-TENGAH)  -->
+    <!-- BAHAGIAN 2: PILIHAN PAKEJ PLAN (DI TENGAH) -->
     <!-- ========================================== -->
     <section id="pakej" class="max-w-7xl mx-auto px-4 py-16">
-        <!-- SIMPAN KOD SECTION PAKEJ ASAL ANDA DI SINI -->
-        <!-- (KOD PAKEJ EZ35, EZ50, DLL) -->
+        <div class="text-center mb-12">
+            <h2 class="text-3xl font-bold text-gray-900 mb-2">Pilihan Pakej Populer</h2>
+            <p class="text-gray-600">Pilih pelan yang sesuai dengan keperluan internet harian anda</p>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-8 items-center">
+            
+            <!-- Pakej 1: EZ35 -->
+            <div class="bg-white rounded-2xl shadow-md border border-gray-100 p-8 text-center hover:shadow-lg transition">
+                <h3 class="text-xl font-bold text-gray-800 mb-4">Pakej EZ35</h3>
+                <div class="text-4xl font-extrabold text-purple-700 mb-2">RM 35 <span class="text-base font-normal text-gray-500">/bulan</span></div>
+                <p class="text-gray-600 text-sm mb-6">Pilihan asas terbaik untuk penggunaan harian.</p>
+                <a href="https://wa.me/601131102908?text=Saya%20nak%20daftar%20Pakej%20EZ35" target="_blank" class="block w-full py-3 bg-purple-100 text-purple-700 font-semibold rounded-xl hover:bg-purple-200 transition">Pilih Pakej</a>
+            </div>
+
+            <!-- Pakej 2: EZ50 (PALING LARIS) -->
+            <div class="bg-white rounded-2xl shadow-xl border-2 border-purple-500 p-8 text-center relative transform md:-translate-y-2">
+                <span class="bg-purple-600 text-white text-xs font-bold uppercase tracking-wider px-4 py-1 rounded-full absolute -top-3 left-1/2 transform -translate-x-1/2">PALING LARIS</span>
+                <h3 class="text-xl font-bold text-gray-800 mb-4 mt-2">Pakej Paling Berbaloi EZ50</h3>
+                <div class="text-4xl font-extrabold text-purple-700 mb-2">RM 50 <span class="text-base font-normal text-gray-500">/bulan</span></div>
+                <p class="text-gray-600 text-sm mb-6">Internet tanpa had & liputan terpantas.</p>
+                <a href="https://wa.me/601131102908?text=Saya%20nak%20daftar%20Pakej%20EZ50" target="_blank" class="block w-full py-3 bg-purple-600 text-white font-semibold rounded-xl hover:bg-purple-700 transition">Pilih Pakej</a>
+            </div>
+
+            <!-- Pakej 3: Ultra -->
+            <div class="bg-white rounded-2xl shadow-md border border-gray-100 p-8 text-center hover:shadow-lg transition">
+                <h3 class="text-xl font-bold text-gray-800 mb-4">Pakej Ultra</h3>
+                <div class="text-4xl font-extrabold text-purple-700 mb-2">RM 80 <span class="text-base font-normal text-gray-500">/bulan</span></div>
+                <p class="text-gray-600 text-sm mb-6">Kuota maksima untuk penguna tegar & perniagaan.</p>
+                <a href="https://wa.me/601131102908?text=Saya%20nak%20daftar%20Pakej%20Ultra" target="_blank" class="block w-full py-3 bg-purple-100 text-purple-700 font-semibold rounded-xl hover:bg-purple-200 transition">Pilih Pakej</a>
+            </div>
+
+        </div>
     </section>
 
 
@@ -85,7 +116,7 @@
                 <img src="{{ asset('images/kena-cari-orang.jpg') }}" alt="Kena Cari Orang" style="width: 100%; height: auto; display: block;">
             </div>
 
-            <!-- Gambar 7 (Boleh tambah gambar lain yang ada dalam folder jika mahu) -->
+            <!-- Gambar 7 -->
             <div style="border-radius: 16px; overflow: hidden; box-shadow: 0 10px 25px rgba(0,0,0,0.15);">
                 <img src="{{ asset('images/cara-buat-income.jpg') }}" alt="Cara Buat Income" style="width: 100%; height: auto; display: block;">
             </div>
