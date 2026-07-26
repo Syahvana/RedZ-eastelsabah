@@ -124,6 +124,76 @@
         </div>
     </section>
     </footer>
+<!-- ========================================== -->
+    <!-- BUTANG TERAPUNG: BELI SIMKAD RM10 SEKARANG -->
+    <!-- ========================================== -->
+    <a href="https://wa.me/601131102908?text=Saya%20nak%20beli%20simkad%20RM10%20sekarang" 
+       target="_blank" 
+       class="floating-buy-btn">
+        <!-- Ikon Simkad / WhatsApp -->
+        <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="currentColor" viewBox="0 0 16 16">
+            <path d="M11 1a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1h6zM5 0a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2V2a2 2 0 0-2-2H5z"/>
+            <path d="M8 14a1 1 0 1 0 0-2 1 1 0 0 0 0 2z"/>
+        </svg>
+        <span>Beli Simkad RM10 Sekarang</span>
+    </a>
 
+    <!-- Gaya CSS Butang Terapung -->
+    <style>
+        .floating-buy-btn {
+            position: fixed;
+            bottom: 25px;
+            right: 25px;
+            z-index: 99999;
+            background: linear-gradient(135deg, #25D366, #128C7E);
+            color: #ffffff !important;
+            padding: 14px 22px;
+            border-radius: 50px;
+            font-weight: bold;
+            font-size: 15px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            text-decoration: none !important;
+            transition: all 0.3s ease;
+            animation: pulse-green 2s infinite;
+        }
+
+        .floating-buy-btn:hover {
+            transform: scale(1.08);
+            background: linear-gradient(135deg, #128C7E, #075E54);
+            box-shadow: 0 12px 25px rgba(0, 0, 0, 0.4);
+        }
+
+        /* Kesan Animasi Denyutan */
+        @keyframes pulse-green {
+            0% {
+                box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7);
+            }
+            70% {
+                box-shadow: 0 0 0 15px rgba(37, 211, 102, 0);
+            }
+            100% {
+                box-shadow: 0 0 0 0 rgba(37, 211, 102, 0);
+            }
+        }
+
+        /* Penyesuaian Saiz untuk Skrin Telefon Bimbit */
+        @media (max-width: 640px) {
+            .floating-buy-btn {
+                bottom: 15px;
+                right: 50%;
+                transform: translateX(50%);
+                width: 90%;
+                justify-content: center;
+                font-size: 14px;
+                padding: 12px 18px;
+            }
+            .floating-buy-btn:hover {
+                transform: translateX(50%) scale(1.03);
+            }
+        }
+    </style>
 </body>
 </html>
