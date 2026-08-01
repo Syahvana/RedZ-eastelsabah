@@ -23,7 +23,7 @@
             <i class="fa-solid fa-signal text-amber-400 text-2xl"></i>
             <span class="font-bold text-xl tracking-wider"><span class="text-red-500 font-extrabold">REDZ</span> EASTEL SABAH</span>
         </div>
-        <a href="https://wa.me/60108039049?text=Hai%20Redz%20Eastel,%20saya%20nak%20tanya%20pasal%20simcard" 
+        <a href="https://forms.gle/SSuwjAnnUC2orj4W8" 
            target="_blank" 
            class="bg-amber-400 hover:bg-amber-500 text-purple-950 font-bold px-4 py-2 rounded-full text-sm transition duration-300 shadow">
            <i class="fa-brands fa-whatsapp mr-1 text-lg"></i> Hubungi Kami
@@ -81,7 +81,7 @@
                 <h3 class="text-xl font-bold text-gray-800 mb-4">Pakej EZ35</h3>
                 <div class="text-4xl font-extrabold text-purple-700 mb-2">RM 35 <span class="text-base font-normal text-gray-500">/bulan</span></div>
                 <p class="text-gray-600 text-sm mb-6">Pilihan asas terbaik untuk penggunaan harian.</p>
-                <a href="https://wa.me/60108039049?text=Saya%20nak%20daftar%20Pakej%20EZ35" target="_blank" class="block w-full py-3 bg-purple-100 text-purple-700 font-semibold rounded-xl hover:bg-purple-200 transition">Pilih Pakej</a>
+                <a href="https://forms.gle/SSuwjAnnUC2orj4W8" target="_blank" class="block w-full py-3 bg-purple-100 text-purple-700 font-semibold rounded-xl hover:bg-purple-200 transition">Pilih Pakej</a>
             </div>
 
             <!-- Pakej 2: EZ50 (PALING LARIS) -->
@@ -90,7 +90,7 @@
                 <h3 class="text-xl font-bold text-gray-800 mb-4 mt-2">Pakej Paling Berbaloi EZ50</h3>
                 <div class="text-4xl font-extrabold text-purple-700 mb-2">RM 50 <span class="text-base font-normal text-gray-500">/bulan</span></div>
                 <p class="text-gray-600 text-sm mb-6">Internet tanpa had & liputan terpantas.</p>
-                <a href="https://wa.me/60108039049?text=Saya%20nak%20daftar%20Pakej%20EZ50" target="_blank" class="block w-full py-3 bg-purple-600 text-white font-semibold rounded-xl hover:bg-purple-700 transition">Pilih Pakej</a>
+                <a href="https://forms.gle/SSuwjAnnUC2orj4W8" target="_blank" class="block w-full py-3 bg-purple-600 text-white font-semibold rounded-xl hover:bg-purple-700 transition">Pilih Pakej</a>
             </div>
 
             <!-- Pakej 3: EZ98 -->
@@ -98,7 +98,7 @@
                 <h3 class="text-xl font-bold text-gray-800 mb-4">Pakej EZ98</h3>
                 <div class="text-4xl font-extrabold text-purple-700 mb-2">RM 98 <span class="text-base font-normal text-gray-500">/bulan</span></div>
                 <p class="text-gray-600 text-sm mb-6">Kuota maksima untuk penguna tegar & perniagaan.</p>
-                <a href="https://wa.me/60108039049?text=Saya%20nak%20daftar%20Pakej%20Ultra" target="_blank" class="block w-full py-3 bg-purple-100 text-purple-700 font-semibold rounded-xl hover:bg-purple-200 transition">Pilih Pakej</a>
+                <a href="https://forms.gle/SSuwjAnnUC2orj4W8" target="_blank" class="block w-full py-3 bg-purple-100 text-purple-700 font-semibold rounded-xl hover:bg-purple-200 transition">Pilih Pakej</a>
             </div>
 
         </div>
@@ -137,7 +137,7 @@
 <!-- ========================================== -->
     <!-- BUTANG TERAPUNG: BELI SIMKAD RM10 SEKARANG -->
     <!-- ========================================== -->
-    <a href="https://wa.me/60108039049?text=Saya%20nak%20beli%20simkad%20RM10%20sekarang" 
+    <a href="https://forms.gle/SSuwjAnnUC2orj4W8" 
        target="_blank" 
        class="floating-buy-btn">
         <!-- Ikon Simkad / WhatsApp -->
